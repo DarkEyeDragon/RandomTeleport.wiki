@@ -1,3 +1,13 @@
+### Setting up worlds
+
+If you want players to be able to RTP in a world, you first need to add that world to the config. You can either do this with the `/rtp addworld` command or modifying the worlds section and adjusting it to your needs manually. The config is just the `config.yml` in the RandomTeleport folder.
+
+### Multiple worlds
+
+If you want to have multiple worlds to RTP in, the process is pretty much the same as the previous section. You add the world you want to. And configure it as you like.
+
+However it's important to note that if the users need to teleport to another world that they need the `rtp.teleport.world` permission to do so. Otherwise they can only rtp in that world if they're already in that world. You can set `needs_world_permission`to true (using the /rtp addworld command) or manually in the config to make it so players need that world permission (`rtp.world.<worldname>`) to be able to teleport in it. You can give them `rtp.world.*` if you want them to be able to all worlds regardless of permissions.
+
 ### Economy
 To get economy integration you need to add [Vault](https://www.spigotmc.org/resources/vault.34315/) to your plugins directory
 
@@ -74,6 +84,9 @@ Larger rtp radiuses improve the chance of finding a safe location. So if you hav
 
 the `worlds` section is quite self explanitory. This is where you add the worlds that you want people to be able to rtp in.
 No one can rtp in worlds that are not on this list. Not even OP's. This is a hardcoded limit to prevent having to generate locations for every loaded world. 
+The `use_worldborder` is a boolean (true/false) that defines if the radius and offset should be gotten from the world border. If you havent set the vanilla worldborder it'll use the default worldborder values (there is now a worldborder in every world) but its very big.
+
+`needs_world_permission` is a boolean. When set to true it will require the people to rtp in that world to have the `rtp.world.<worldname>` permission. 
 
 **Note** As mentioned in the config comments. The `offset` and `radius` are ignored if use_worldborder is set to true. In the default world the number is just set to show what it could be. Changing it will have no effect if you have a worldborder.
 
