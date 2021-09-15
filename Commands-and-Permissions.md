@@ -4,7 +4,7 @@
 
 ## User Commands
 
-### Command
+### RTP Command
 
 /rtp [player] [world]
 
@@ -18,7 +18,7 @@
 
 ## Admin Commands
 
-### Command
+### Reload
 
 /rtp reload
 
@@ -26,7 +26,7 @@
 
 `rtp.admin.reload` Reload the config and repopulate the queues
 
-### Command
+### Remove world
 
 /rtp removeworld
 
@@ -34,7 +34,7 @@
 
 `rtp.admin.removeworld`
 
-### Command
+### Reset Cooldown Command
 
 /rtp resetcoodown <player> 
 
@@ -44,7 +44,7 @@ Removes the cooldown of a player
 
 `rtp.admin.resetcooldown`
 
-### Command
+### Set Price Command
 
 /rtp setprice
 
