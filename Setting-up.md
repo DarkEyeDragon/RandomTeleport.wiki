@@ -2,6 +2,8 @@
 
 If you want players to be able to RTP in a world, you first need to add that world to the config. You can either do this with the `/rtp addworld` command or modifying the worlds section and adjusting it to your needs manually. The config is just the `config.yml` in the RandomTeleport folder.
 
+Note that the `world` in the `worlds` section refers to the **DEFAULT** world name. So if you changed the name of your world you need to change it there too. And to be on the safe side make sure it matches case as well (`World` is not the same as `world`).
+
 ### Multiple worlds
 
 If you want to have multiple worlds to RTP in, the process is pretty much the same as the previous section. You add the world you want to. And configure it as you like.
