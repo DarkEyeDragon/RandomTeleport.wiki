@@ -1,17 +1,25 @@
-### Setting up worlds
+### Download 
+Get the last development version of the plugin from https://ci.darkeyedragon.me/
 
-If you want players to be able to RTP in a world, you first need to add that world to the config. You can either do this with the `/rtp addworld` command or modifying the worlds section and adjusting it to your needs manually. The config is just the `config.yml` in the RandomTeleport folder.
+Or the last stable build from https://www.spigotmc.org/resources/76021/
+### Install
+1. Add the plugin in your plugins folder.
+2. Start your server so it generates the default config for you.
+3. (Stop the server) or use the `/rtp reload` command later
 
-Note that the `world` in the `worlds` section refers to the **DEFAULT** world name. So if you changed the name of your world you need to change it there too. And to be on the safe side make sure it matches case as well (`World` is not the same as `world`).
+### Adding worlds to RTP in
+If you want players to be able to RTP in a world, you first need to add that world to the config. ~~You can either do this with the `/rtp addworld`command~~ (currently not implemented) or modifying the `worlds` section and adjusting it to your needs manually. The config is just the `config.yml` in the RandomTeleport folder.
+
+Note that the `world` in the `worlds` section refers to the actual world name. So if you changed the name of your world you need to change it there too. And to be on the safe side make sure it matches case as well (`World` is not the same as `world`).
 
 ### Multiple worlds
 
 If you want to have multiple worlds to RTP in, the process is pretty much the same as the previous section. You add the world you want to. And configure it as you like.
 
-However it's important to note that if the users need to teleport to another world that they need the `rtp.teleport.world` permission to do so. Otherwise they can only rtp in that world if they're already in that world. You can set `needs_world_permission`to true (using the /rtp addworld command) or manually in the config to make it so players need that world permission (`rtp.world.<worldname>`) to be able to teleport in it. You can give them `rtp.world.*` if you want them to be able to all worlds regardless of permissions.
+However it's important to note that if the users need to teleport to a world they're not currently in they need the `rtp.teleport.world` permission to do so. Otherwise they can only rtp the world if they're already in that world. You can set `needs_world_permission` to `true` in the config to make it so players need that world permission (`rtp.world.<worldname>`) to be able to teleport in it. You can give them `rtp.world.*` if you want them to be able to teleport in all worlds.
 
 ### Economy
-To get economy integration you need to add [Vault](https://www.spigotmc.org/resources/vault.34315/) to your plugins directory
+To get economy integration you need to add [Vault](https://www.spigotmc.org/resources/vault.34315/) to your plugins directory and an economy plugin like [EssentialsX](https://essentialsx.net/)
 
 ### Config
 The config comes pre configured for basic use cases.
